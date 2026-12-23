@@ -1,0 +1,11 @@
+# Run artifacts (do not commit)
+ServiceTags_Current.json
+ServiceTags_Metadata.json
+ServiceTags_Changes.html
+ServiceTags_*.baseline.json
+ServiceTags_Metadata.*.json
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
