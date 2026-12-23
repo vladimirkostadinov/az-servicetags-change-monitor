@@ -152,9 +152,6 @@ Register-ScheduledTask -TaskName 'AzServiceTagsMonitor' -Action $Action -Trigger
 - Run artifacts (`ServiceTags_Current.json`, `ServiceTags_Metadata.json`, `ServiceTags_Changes.html`) should not be committed; see `.gitignore`.
 - The module never sends email. The report is intentionally email-safe HTML so notification can be bolted on without rework.
 
-## Contributing
-
-Issues and PRs are welcome. Keep the MS module conventions: approved verbs, `AzServiceTags*` prefixed nouns, one function per file in `Public/` or `Private/`.
 
 ## License
 
